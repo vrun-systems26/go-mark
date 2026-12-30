@@ -1,0 +1,86 @@
+{
+ "events": 33,
+ "runs": 893,
+ "failed": 119,
+ "low": 0.11253133746053563,
+ "high": 0.15712787549301155,
+ "dq": {
+  "not given": 30,
+  "false start": 2,
+  "zone": 20,
+  "lane": 9
+ },
+ "dnf": 58,
+ "slower": {
+  "0.05": {
+   "qualifiers": 106,
+   "out": 4,
+   "medalists": 99,
+   "lost": 5
+  },
+  "0.1": {
+   "qualifiers": 106,
+   "out": 14,
+   "medalists": 99,
+   "lost": 11
+  },
+  "0.15": {
+   "qualifiers": 106,
+   "out": 22,
+   "medalists": 99,
+   "lost": 17
+  },
+  "0.2": {
+   "qualifiers": 106,
+   "out": 32,
+   "medalists": 99,
+   "lost": 27
+  },
+  "0.3": {
+   "qualifiers": 106,
+   "out": 38,
+   "medalists": 99,
+   "lost": 40
+  },
+  "0.5": {
+   "qualifiers": 106,
+   "out": 57,
+   "medalists": 99,
+   "lost": 61
+  }
+ },
+ "highSchool": {
+  "runs": 1886,
+  "failed": 72,
+  "low": 0.03042449815953588,
+  "high": 0.047805127011166265,
+  "races": 102,
+  "faster": {
+   "0.05": {
+    "teams": 1712,
+    "lose": 401,
+    "gain": 401
+   },
+   "0.1": {
+    "teams": 1712,
+    "lose": 724,
+    "gain": 724
+   },
+   "0.2": {
+    "teams": 1712,
+    "lose": 1108,
+    "gain": 1108
+   },
+   "0.3": {
+    "teams": 1712,
+    "lose": 1314,
+    "gain": 1314
+   },
+   "0.5": {
+    "teams": 1712,
+    "lose": 1544,
+    "gain": 1544
+   }
+  }
+ }
+}

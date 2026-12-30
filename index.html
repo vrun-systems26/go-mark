@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Go Mark: where to put the tape for a 4×100 handoff</title>
+<meta name="description" content="Enter two sprint times per runner and Go Mark tells your 4×100 relay where to put the takeoff tape, then adjusts it after every practice handoff.">
+<meta property="og:title" content="Go Mark"><meta property="og:description" content="Where to put the tape for a 4×100 handoff."><meta property="og:image" content="https://vrun-systems26.github.io/go-mark/docs/go-mark.jpg">
+<link rel="icon" href="assets/icon.svg"><link rel="preload" href="assets/font/barlow-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="scene" aria-hidden="true"></canvas>
+<header><h1>Go Mark</h1><p>Where to put the tape for a 4×100 handoff</p></header>
+
+<main>
+  <section id="answer" aria-live="polite">
+    <p id="who"></p>
+    <p id="dist"></p>
+    <p id="how"></p>
+    <p id="odds"></p>
+    <button id="enter" data-sheet="times">Enter your runners’ times</button>
+    <button id="reset" class="text" hidden>Go back to the best mark</button>
+  </section>
+
+  <section id="lane" aria-label="The lane from above">
+    <div id="lanebox"><i id="z0">zone starts</i><i id="z1">zone ends</i><i id="tapeflag">drag tape</i><i id="dots">100 simulated handoffs</i>
+    <input id="slide" type="range" min="0" max="12" step="0.0254" aria-label="Tape distance behind the zone"></div>
+  </section>
+
+  <nav id="legs" aria-label="Handoffs"></nav>
+  <fieldset id="risk"><legend>How much are you willing to risk?</legend></fieldset>
+  <div id="tools"><button data-sheet="times">Runner times</button><button data-sheet="log">Practice runs</button><button data-sheet="why">Why this mark</button><button data-sheet="card">Take it to the track</button></div>
+</main>
+
+<div id="veil" hidden></div>
+<aside id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheettitle" hidden><button id="close" aria-label="Close">×</button><h2 id="sheettitle"></h2><div id="body"></div></aside>
+<noscript>Go Mark needs JavaScript to run its calculations. Nothing you enter leaves this page.</noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
